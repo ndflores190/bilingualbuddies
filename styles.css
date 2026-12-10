@@ -25,6 +25,8 @@ h2 { color: #0f766e; font-size: 1.6rem; margin-top: 2rem; }
 .card h3 { font-size: 1rem; margin: 0.75rem 0.75rem 0.25rem; }
 .detail { font-size: 0.9rem; color: #444; margin: 0 0.75rem 0.25rem; }
 .price { font-weight: 700; font-size: 1.15rem; margin: 0 0.75rem; color: #0f766e; }
+.was { text-decoration: line-through; color: #6b7280; font-weight: 400; font-size: 0.95rem; }
+.sale-note { font-weight: 700; color: #E85D3D; margin: 0 0.75rem; font-size: 0.9rem; }
 .cta { margin: 0.25rem 0.75rem 0.9rem; color: #c2410c; font-weight: 600; }
 footer { text-align: center; padding: 2rem 1rem; color: #595959; font-size: 0.9rem; }
 footer a { color: #0f766e; }
