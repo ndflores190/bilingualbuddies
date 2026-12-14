@@ -28,4 +28,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://ndflores190.github.io/bilingualbuddies/sitemap.xml
+Sitemap: https://bilingual.zentroforge.com/sitemap.xml
